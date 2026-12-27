@@ -4,6 +4,7 @@ PHP 8 + MySQL (PDO) ile gelistirilmis, daire sakinlerinin borc-alacak durumunu, 
 
 ## Ozellikler
 
+- Site : http://localhost/E-Ticaret%20ve%20Finans/public/index.php
 - Admin ve Kullanici olmak uzere iki rol
 - Oturum tabanli login/logout ve `password_hash()` ile sifre saklama
 - Daire, kullanici, aidat hareketi, gider ve duyuru CRUD islemleri
